@@ -6,20 +6,32 @@
     <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/axios@1.1.2/dist/axios.min.js"></script>
     <link rel="stylesheet" href="style.css" />
-    <title>My index page</title>
+    <title>Recipe AI Generator</title>
   </head>
   <body>
-    <h1>Recipes AI Generator</h1>
-    <form>
-      <input
-        type="text"
-        placeholder="Enter the recipe you like..."
-        required
-        autofocus
-        autocomplete="off"
-        class="instructions"
-      />
-      <input type="submit" value="Generate" class="submit-button" />
-    </form>
+    <div class="container">
+      <h1>🍽️ Recipes AI Generator</h1>
+
+      <form id="ai-recipe-generator">
+        <input
+          type="text"
+          id="user-recipe"
+          placeholder="Enter the recipe you like..."
+          required
+          autofocus
+          autocomplete="off"
+          class="instructions"
+        />
+        <input type="submit" value="Generate Recipe" class="submit-button" />
+      </form>
+
+      <div id="recipe-card" class="hidden">
+        <h2>🍳 Your Recipe Result</h2>
+        <hr />
+        <div id="recipe"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
   </body>
 </html>
